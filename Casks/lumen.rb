@@ -14,7 +14,7 @@ cask "lumen" do
 
   # a app avisa e instala as versões novas sozinha
   auto_updates true
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "Lumen.app"
 
