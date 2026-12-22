@@ -1,6 +1,6 @@
 cask "lumen" do
-  version "3.9.6"
-  sha256 "d47c3ea86d8fb1399b0c0ff0e7430085bf30f8e8177a7e58a5478d9c76dca6c6"
+  version "3.9.7"
+  sha256 "bea081c15cf7b0911521d45394328deef254fc7f6c119fa8ca1b1cb65700cd51"
 
   url "https://github.com/HamiltonPrado/lumen-mac/releases/download/v#{version}/Lumen-#{version}.dmg"
   name "Lumen"
